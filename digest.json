@@ -2,6 +2,83 @@
  "version": 1,
  "items": [
   {
+   "key": "9e6692d53c9f3693",
+   "title": "Another arrondissement of Paris: The Nashville roots of an amazing Harlem landmark",
+   "link": "https://amsterdamnews.com/news/2026/12/17/the-nashville-roots-of-an-amazing-harlem-landmark/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/9e6692d53c9f3693.html",
+   "summary": "This historic building was once home to a Harlem nightclub proprietor who was the son of the Fisk Jubilee Singers\u2019 founder.",
+   "category": "harlem",
+   "source": "Amsterdam News",
+   "author": "MICHAEL HENRY ADAMS",
+   "published": "2026-12-17T05:04:55+00:00"
+  },
+  {
+   "key": "3fe6aa3f664e86c3",
+   "title": "Yankees news: MLB lockout spoils pursuit of Japanese star Shoki Oda",
+   "link": "https://www.pinstripealley.com/yankees-news/216965/yankees-news-mlb-lockout-shoki-oda-pitcher-npb-ben-rice-engagement-eli-morgan-yanquiel-fernandez",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/3fe6aa3f664e86c3.html",
+   "summary": "It was reported that the Yankees offered a signing bonus in excess of $3 million which was mooted by the lockout\u2019s likely postponement of the opening of the January 2027 international signing period. Another factor that influenced Oda\u2019s decision was Hideki Matsui, the manager of the Giants, who\u2026",
+   "category": "yankees",
+   "source": "Pinstripe Alley",
+   "author": "Peter Brody",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "7d6fb065c2c996bb",
+   "title": "The Jets squander an opportunity as Aaron Glenn faces an inflection point",
+   "link": "https://amsterdamnews.com/news/2026/12/17/jets-squander-as-aaron-glenn-faces-an-inflection-point/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/7d6fb065c2c996bb.html",
+   "summary": "Instead, the Jets snatched defeat from the jaws of victory. Blowing a one-point lead after taking a 22-21 advantage on a one-yard pass from quarterback Geno Smith to wide receiver Adonai Mitchell with just 0:37 remaining. Yes, only 37 seconds away from perhaps changing perceptions, attitudes and\u2026",
+   "category": "harlem",
+   "source": "Amsterdam News",
+   "author": "JAIME C. HARRIS AmNews Sports Editor",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "cd16984905b9cadd",
+   "title": "The uneven Knicks try to stay above .500 on a long road trip",
+   "link": "https://amsterdamnews.com/news/2026/12/17/the-uneven-knicks-try-to-stay-above-on-a-long-road-trip/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/cd16984905b9cadd.html",
+   "summary": "Various reasons explain why the Knicks have been an average team thus far this season. They were 14-12 prior to playing the New Orleans Pelicans on the road last night (Wednesday), the fourth game of a six game road trip. The Knicks were 2-1 after the third game, having defeated the Charlotte\u2026",
+   "category": "harlem",
+   "source": "Amsterdam News",
+   "author": "JAIME C. HARRIS AmNews Sports Editor",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "511cfd3b68639821",
+   "title": "Councilmember Yusef Salaam: \u2018Justice for Jacky\u2019 and fighting anti-Blackness are not in competition",
+   "link": "https://amsterdamnews.com/news/2026/12/17/justice-for-jacky-and-fighting-anti-blackness-are-not-in-competition/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/511cfd3b68639821.html",
+   "summary": "Councilmember Yusef Salaam in calls for unity between Asian and Black New Yorkers and against collective blame over Liang\u2019s killing.",
+   "category": "harlem",
+   "source": "Amsterdam News",
+   "author": "Tandy Lau",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "0a08b2fe13abc744",
+   "title": "\u2018Your Arms Too Short to Box With God\u2019 commemorated on its 50th anniversary",
+   "link": "https://amsterdamnews.com/news/2026/12/17/your-arms-too-short-to-box-with-god-commemorated-on-its-50th-anniversary/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/0a08b2fe13abc744.html",
+   "summary": "You need only hear the rousing title song, \u201cYour Arms Too Short to Box With God,\u201d to be jolted from your seat and transported to 1976, when this powerful musical premiered. Several audience members recalled the original rendition, which this 50th anniversary concert attempted to recapture. The\u2026",
+   "category": "harlem",
+   "source": "Amsterdam News",
+   "author": "Herb Boyd",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "b804b064c2cbe9ca",
+   "title": "The flawed Protect College Sports Act suppresses athletes\u2019 agency",
+   "link": "https://amsterdamnews.com/news/2026/12/17/the-flawed-protect-college-sports-act-suppresses-athletes-agency/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/b804b064c2cbe9ca.html",
+   "summary": "This followed the House's vote last Friday to advance the unamended Senate bill, which was defeated (220-205).",
+   "category": "harlem",
+   "source": "Amsterdam News",
+   "author": "JAIME C. HARRIS AmNews Sports Editor",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
    "key": "e8eeafd6303cd002",
    "title": "Google to let NYC schools opt out of AI search features under $1B settlement",
    "link": "https://gothamist.com/news/google-to-let-nyc-schools-opt-out-of-ai-search-features-under-1-billion-settlement",
@@ -22,6 +99,17 @@
    "source": "Gothamist",
    "author": "Charles Lane",
    "published": "2026-12-16T22:47:00+00:00"
+  },
+  {
+   "key": "c7606352bcbc3ae7",
+   "title": "Yankees To Re-Sign Eli Morgan To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/yankees-to-re-sign-eli-morgan-to-minor-league-deal.html",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/c7606352bcbc3ae7.html",
+   "summary": "Morgan, 31 in May, has pitched in parts of six big league seasons. He debuted with Cleveland in 2021, making 18 starts with a lackluster 5.34 earned run average. He got moved to the bullpen and had strong results for a few years.\u2026",
+   "category": "yankees",
+   "source": "MLB Trade Rumors (Yankees)",
+   "author": "Darragh McDonald",
+   "published": "2026-12-16T22:29:18+00:00"
   },
   {
    "key": "469ff15087dfbdba",
@@ -134,6 +222,17 @@
    "published": "2026-12-16T18:33:52+00:00"
   },
   {
+   "key": "7615f80a8093711c",
+   "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Luis Avil\u00e1n",
+   "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-luis-avilan.html",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/7615f80a8093711c.html",
+   "summary": "Luis Avil\u00e1n had a ten-year career as a left-handed reliever. Born in Venezuela, the Braves signed him as an international amateur in 2005. He worked his way up the minor league ladder and made his major league debut in 2012, tossing 36 innings with a flat earned run average of 2.00.\u2026",
+   "category": "yankees",
+   "source": "MLB Trade Rumors (Yankees)",
+   "author": "Darragh McDonald",
+   "published": "2026-12-16T17:55:12+00:00"
+  },
+  {
    "key": "178204d9e23d97b5",
    "title": "Mamdani and schools chancellor announce their vision for improving NY public schools",
    "link": "https://gothamist.com/news/mamdani-and-schools-chancellor-announce-their-vision-for-improving-ny-public-schools",
@@ -233,6 +332,17 @@
    "published": "2026-12-16T11:00:00+00:00"
   },
   {
+   "key": "1541285fe48884a8",
+   "title": "Queens vigil honors Jacky Liang, council member urges bail reform review",
+   "link": "http://www.ny1.com/nyc/all-boroughs/news/2026/12/17/elmhurst-vigil-honors-jacky-liang-council-member-urges-bail-reform-review",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/1541285fe48884a8.html",
+   "summary": "Mourners gathered in Elmhurst, Queens, to honor Jacky Liang.",
+   "category": "nyc",
+   "source": "NY1",
+   "author": "Emma Barnett",
+   "published": "2026-12-16T10:13:00+00:00"
+  },
+  {
    "key": "285b8f6d2625817f",
    "title": "Why New Yorkers Are Seeing Trees Blooming in December",
    "link": "https://www.thecityreporter.nyc/2026/12/16/cherry-blossoms-december-blooms-warm-weather/",
@@ -264,6 +374,28 @@
    "source": "NY1",
    "author": "Spectrum News Staff",
    "published": "2026-12-16T09:43:00+00:00"
+  },
+  {
+   "key": "1085f993cedae44e",
+   "title": "Some MTA board members question fare increase amid affordability concerns",
+   "link": "http://www.ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/1085f993cedae44e.html",
+   "summary": "\u201cThis plan is all about affordability for me,\u201d MTA board member Melva Miller said. \u201cAnd at a time when so many New Yorkers are struggling to make ends meet, I have real concerns about asking them to pay more for fares and tolls.\u201d \u201cWe have to explore every corner to find any revenue source that\u2019s\u2026",
+   "category": "nyc",
+   "source": "NY1",
+   "author": "Samantha Liebman",
+   "published": "2026-12-16T08:33:00+00:00"
+  },
+  {
+   "key": "77d79ac06e334161",
+   "title": "Comptroller Levine releases annual report on state of city\u2019s economy and finances",
+   "link": "http://www.ny1.com/nyc/all-boroughs/inside-city-hall/2026/12/16/comptroller-levine-releases-annual-report-on-state-of-citys-economy-and-finances",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/77d79ac06e334161.html",
+   "summary": "According to the report, the city\u2019s economy could see one of four different outcomes as AI continues to rapidly grow.",
+   "category": "nyc",
+   "source": "NY1",
+   "author": "Spectrum News Staff",
+   "published": "2026-12-16T08:00:00+00:00"
   },
   {
    "key": "2ab2072570544169",
@@ -308,138 +440,6 @@
    "source": "NY1",
    "author": "Spectrum News Staff",
    "published": "2026-12-16T04:20:00+00:00"
-  },
-  {
-   "key": "85762c09fe62030d",
-   "title": "'The Nutcracker' returns for holiday season at New York City Ballet",
-   "link": "http://www.ny1.com/nyc/all-boroughs/news/2026/12/16/the-nutcracker-returns-for-holiday-season-at-new-york-city-ballet",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/85762c09fe62030d.html",
-   "summary": "George Balanchine\u2019s \u201cThe Nutcracker\u201d is back at Lincoln Center for the holiday season.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Spectrum News Staff",
-   "published": "2026-12-16T04:18:00+00:00"
-  },
-  {
-   "key": "70bdbcc5739d03ce",
-   "title": "Gerald Cyrus\u2019 \u2018Uptown Odyssey\u2019 celebrates and immortalizes 1990s Harlem",
-   "link": "https://amsterdamnews.com/news/2026/12/15/uptown-odyssey-celebrates-and-immortalizes-harlem/",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/70bdbcc5739d03ce.html",
-   "summary": "When Gerald Cyrus received his first camera as a Christmas present in 1983, no one could have imagined that photography would become his life.",
-   "category": "harlem",
-   "source": "Amsterdam News",
-   "author": "ROBERT GERHARDT",
-   "published": "2026-12-16T04:04:27+00:00"
-  },
-  {
-   "key": "4c20b4b24c767fc3",
-   "title": "Mamdani to roll out education plan called 'Best in Class'",
-   "link": "http://www.ny1.com/nyc/all-boroughs/education/2026/12/15/mamdani-to-roll-out-education-plan-called-best-in-class",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/4c20b4b24c767fc3.html",
-   "summary": "Mayor Zohran Mamdani will outline a new plan for the city\u2019s public schools Wednesday \u2014 including the designation of what he\u2019s calling \u201cWorld Class Schools\u201d in all the city\u2019s districts. Those working groups will also work on proposals to merge schools that have become too small \u2014 likely to be an\u2026",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Jillian Jorgensen",
-   "published": "2026-12-16T04:00:00+00:00"
-  },
-  {
-   "key": "04bc41b049b096a1",
-   "title": "Harlem World Magazine\u2019s Founder Danny Tisdale Elected To The VCCA Fellows Council, 2030 Class",
-   "link": "https://www.harlemworldmagazine.com/harlem-world-magazines-founder-danny-tisdale-elected-to-the-vcca-fellows-council-2030-class/",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/04bc41b049b096a1.html",
-   "summary": "VCCA Fellows Council stated, \u201cCongratulations on your election to the 2030 Class of the VCCA Fellows Council! We are grateful for your willingness to sustain and support the important work done by VCCA and its Fellows by serving on the Fellows Council.\u201d Never miss new stories in Harlem",
-   "category": "harlem",
-   "source": "Harlem World",
-   "author": "Harlem World Magazine",
-   "published": "2026-12-15T21:47:17+00:00"
-  },
-  {
-   "key": "4033b8bca47b5959",
-   "title": "Mamdani Kicks Off New York City\u2019s First \u2018Tax The Rich\u2019 Affordability Rally At Brooklyn\u2019s Kings Theater",
-   "link": "https://www.harlemworldmagazine.com/mamdani-kicks-off-new-york-citys-first-tax-the-rich-affordability-rally-at-brooklyns-kings-theater/",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/4033b8bca47b5959.html",
-   "summary": "Measure \u2014 Increase Income tax on millionaires \u2014 +2 percentage points",
-   "category": "harlem",
-   "source": "Harlem World",
-   "author": "Eartha Watts Hicks",
-   "published": "2026-12-15T20:59:30+00:00"
-  },
-  {
-   "key": "ee48cc4f40715c45",
-   "title": "Former Adams Buildings Chief Found Guilty in Bribery Scheme",
-   "link": "https://www.thecityreporter.nyc/2026/12/15/eric-adams-nyc-buildings-eric-ulrich-guilty-bribery-mixed-verdict/",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/ee48cc4f40715c45.html",
-   "summary": "Former city Building Commissioner Eric Ulrich, one of several top aides to ex-Mayor Eric Adams charged with using their positions at City Hall to line their pockets, on Tuesday became the first one to be convicted. Manhattan Supreme Court Justice Daniel Conviser found Ulrich guilty of taking bribes\u2026",
-   "category": "nyc",
-   "source": "The City",
-   "author": "Greg B. Smith",
-   "published": "2026-12-15T19:02:17+00:00"
-  },
-  {
-   "key": "9e18ba18e8a12464",
-   "title": "NYC\u2019s Smallest High School Could Merge With Another School After Enrollment Drops",
-   "link": "https://www.thecityreporter.nyc/2026/12/15/murry-bergtraum-manhattan-merger-funding-doe-education-maker-academy/",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/9e18ba18e8a12464.html",
-   "summary": "New York City officials are considering a plan to merge Murry Bergtraum High School for Business Careers, a storied and once-bustling high school that now enrolls just 80 students, with another school in its building, Chalkbeat has learned. A Chalkbeat investigation in September found that city\u2026",
-   "category": "nyc",
-   "source": "The City",
-   "author": "Michael Elsen-Rooney, Chalkbeat",
-   "published": "2026-12-15T18:23:44+00:00"
-  },
-  {
-   "key": "cd83bc5049ddbc2c",
-   "title": "Yankees Birthday of the Day: Stan Bahnsen",
-   "link": "https://www.pinstripealley.com/yankees-history-trivia/216838/yankees-history-stan-bahnsen-birthday-december-15",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/cd83bc5049ddbc2c.html",
-   "summary": "In modern baseball, starting pitchers are no longer the workhorses they used to be, as third trips through the lineup are often avoided and inning limits add up quickly. However, that was not always the case. Pitchers used to\u2026 pitch, and pitch often.\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Jonathan Farrar",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "key": "851759269431370b",
-   "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says",
-   "link": "https://amsterdamnews.com/news/2026/12/15/a-17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-as-an-adult-judge-says/",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/851759269431370b.html",
-   "summary": "Naizaya Gaddist pleaded not guilty in state court in Brooklyn of the fatal beating of Jiecai \"Jacky\" Liang.",
-   "category": "harlem",
-   "source": "Amsterdam News",
-   "author": "PHILIP MARCELO Associated Press",
-   "published": "2026-12-15T14:15:06+00:00"
-  },
-  {
-   "key": "ac324f4b22db9353",
-   "title": "On-street trash bins coming to parts of the Bronx and Queens next year",
-   "link": "http://www.ny1.com/nyc/all-boroughs/news/2026/12/15/empire-bins-coming-to-parts-of-the-bronx-and-queens-in-2027",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/ac324f4b22db9353.html",
-   "summary": "Bronx Community Districts 2 and 5 and Queens Community District 2 will be getting Empire Bins.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Alyssa Paolicelli",
-   "published": "2026-12-15T12:45:00+00:00"
-  },
-  {
-   "key": "60aed624013300e0",
-   "title": "Yankees Potential Free Agent Target: Sean Newcomb",
-   "link": "https://www.pinstripealley.com/yankees-roster/216861/yankees-free-agent-target-sean-newcomb-rumors-left-handed-reliever-bullpen-swingman-ryan-yarbrough",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/60aed624013300e0.html",
-   "summary": "Ryan Yarbrough was a shrewd signing for the Yankees during his two years in pinstripes, filling his role as the team\u2019s multi-inning lefty swingman ably while also making a handful of clutch spot starts. His departure for the Cubs in free agency leaves a vacancy in the bullpen that Brent Suter\u2019s\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Peter Brody",
-   "published": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "key": "73100254e3657501",
-   "title": "Today on Pinstripe Alley \u2013 12/15/26",
-   "link": "https://www.pinstripealley.com/pinstripe-alley-discussions/216873/today-on-pinstripe-alley-yankees-12-15-26",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/73100254e3657501.html",
-   "summary": "When we\u2019re adrift in the middle of the offseason with nothing to go by, there\u2019s really no rhyme or reason to what we use to lead the day off with other than Remembering Some Guys. The 2012 Yankees were the end of the line for the old guard of the Core Four\u2019s run, but they [\u2026]",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Madison Pavich",
-   "published": "2026-12-15T11:00:00+00:00"
   }
  ]
 }
