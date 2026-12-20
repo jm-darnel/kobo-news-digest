@@ -1,12 +1,12 @@
-# Digest run 2026-12-19T22:59Z
+# Digest run 2026-12-20T04:52Z
 
-1 new items, 40 in window — feed-native 5
+1 new items, 40 in window — extracted 1, feed-native 4
 
 | source | new | feed |
 |---|---|---|
-| Pinstripe Alley | 1 | 10 in feed |
+| Pinstripe Alley | 0 | 10 in feed |
 | MLB Trade Rumors (Yankees) | 2 | 15 in feed |
-| Gothamist | 0 | 40 in feed |
+| Gothamist | 1 | 40 in feed |
 | The City | 0 | 10 in feed |
 | NY1 | 0 | 100 in feed |
 | Gothamist (Harlem) | 0 | 6 in feed |
