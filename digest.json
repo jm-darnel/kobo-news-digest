@@ -2,6 +2,39 @@
  "version": 1,
  "items": [
   {
+   "key": "96603ebdd6008cf9",
+   "title": "Yankees news: How the AL East struck quickly",
+   "link": "https://www.pinstripealley.com/yankees-news/217201/yankees-mlb-news-lockout-cba-al-east-free-agency-orioles-blue-jays",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/96603ebdd6008cf9.html",
+   "summary": "New York Post | Greg Joyce ($): The AL East has somewhat ceded importance to the NL West over the past couple years, but after sending three teams to the playoffs last year and seeing the division winner take the AL pennant each of the last three seasons, the road to the league title still [\u2026]",
+   "category": "yankees",
+   "source": "Pinstripe Alley",
+   "author": "Joshua Diemert",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "key": "427e97340c71a42a",
+   "title": "Port Authority Bus Terminal reopens after suspicious device prompts evacuation",
+   "link": "https://gothamist.com/news/police-activity-partially-shuts-down-port-authority-bus-terminal-in-manhattan",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/427e97340c71a42a.html",
+   "summary": "People walk through the Port Authority Bus Terminal. Police arrested a man Sunday evening and the NYPD bomb squad removed the device.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Phil Corso",
+   "published": "2026-12-21T00:28:00+00:00"
+  },
+  {
+   "key": "08f7ee6f60ddeca2",
+   "title": "Heavy rain, strong winds in NYC could hamper holiday travel on Christmas Eve",
+   "link": "https://gothamist.com/news/heavy-rain-strong-winds-in-nyc-could-hamper-holiday-travel-on-christmas-eve",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/08f7ee6f60ddeca2.html",
+   "summary": "Pedestrians carrying umbrellas cross Seventh Avenue in the rain in Midtown Manhattan. Forecasters say travelers hoping to avoid the storm should consider hitting the road before Wednesday afternoon.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Jill Webb",
+   "published": "2026-12-20T23:38:32+00:00"
+  },
+  {
    "key": "5d6eea089ce1e531",
    "title": "Yankees Social Media Spotlight: Ben Rice gets engaged",
    "link": "https://www.pinstripealley.com/yankees-news/217106/yankees-social-media-ben-rice-wedding-suzyn-waldman-capybara",
@@ -101,17 +134,6 @@
    "published": "2026-12-20T02:23:00+00:00"
   },
   {
-   "key": "51ed7bf1a8b223c2",
-   "title": "MLB Lockout: Where MLBPA, owners stand as sides adjourn until the new year",
-   "link": "https://www.pinstripealley.com/mlb-news/217101/yankees-mlb-lockout-agreements-local-media-revenue-sharing-team-control-qualifying-offer-playoff-reseeding",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/51ed7bf1a8b223c2.html",
-   "summary": "Under the current model, all 30 teams pool 48-percent of their local media rights revenue into a central fund, which then gets disbursed equally back to each team. The owners have long dreamt of centralizing 100-percent of local media rights revenue, accelerated by the collapse of the regional\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Peter Brody",
-   "published": "2026-12-19T20:00:00+00:00"
-  },
-  {
    "key": "84135fc8800ae266",
    "title": "Trump admin says its Penn Station overhaul could snarl subways and trains for years",
    "link": "https://gothamist.com/news/trump-admin-says-its-penn-station-overhaul-could-snarl-subways-and-trains-for-years",
@@ -132,28 +154,6 @@
    "source": "Gothamist",
    "author": "Ryan Kost",
    "published": "2026-12-19T16:38:58+00:00"
-  },
-  {
-   "key": "225bcf2612e099db",
-   "title": "Christmas starts now in NYC movie theaters",
-   "link": "https://gothamist.com/arts-entertainment/christmas-starts-now-in-nyc-movie-theaters",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/225bcf2612e099db.html",
-   "summary": "James Stewart, Donna Reed and Larry Sims in a scene from \"It's a Wonderful Life.\" Here are nine holiday films to see on the big screen.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Emma Stefansky",
-   "published": "2026-12-19T16:00:48+00:00"
-  },
-  {
-   "key": "6c024c5b348a3c5d",
-   "title": "St. John\u2019s Episcopal staff in Far Rockaway call for CEO's ouster amid research scandal",
-   "link": "https://gothamist.com/news/st-johns-episcopal-staff-in-far-rockaway-call-for-ceos-ouster-amid-research-scandal",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/6c024c5b348a3c5d.html",
-   "summary": "State regulators charge that an obstetrician put pregnant patients in jeopardy as part of an unauthorized study.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Caroline Lewis",
-   "published": "2026-12-19T13:00:58+00:00"
   },
   {
    "key": "28a2515cdf048a2f",
