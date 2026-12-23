@@ -2,15 +2,158 @@
  "version": 1,
  "items": [
   {
-   "key": "2852e592e6a1e0a1",
-   "title": "NYC bill aims to help pet owners keep their animals out of shelters",
-   "link": "https://gothamist.com/news/nyc-bill-aims-to-help-pet-owners-keep-their-animals-out-of-shelters",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/2852e592e6a1e0a1.html",
-   "summary": "A dog peeks out of its pen. The measure would require the city to study why New Yorkers give up their pets and connect owners, particularly older adults, with resources to help care for them.",
+   "key": "465f3187df31ab28",
+   "title": "Hochul asks state AG to start criminal probe into Queens hospital's treatment of pregnant patients",
+   "link": "https://gothamist.com/news/hochul-asks-state-ag-to-start-criminal-probe-into-queens-hospitals-treatment-of-pregnant-patients",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/465f3187df31ab28.html",
+   "summary": "A hospital pharmacy. In one instance, St. John's discharged a woman while she was in labor, and she later gave birth in an Uber.",
    "category": "nyc",
    "source": "Gothamist",
-   "author": "Giulia Heyward",
-   "published": "2026-12-23T11:00:57+00:00"
+   "author": "Ben Feuerherd",
+   "published": "2026-12-23T18:54:06+00:00"
+  },
+  {
+   "key": "ecf4f501a9893f02",
+   "title": "Dreaming of a wet Christmas Eve: NJ, NY governors urge drivers to avoid Thursday storm",
+   "link": "https://gothamist.com/news/sherrill-declares-state-of-emergency-as-nj-ny-brace-for-christmas-eve-storm",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/ecf4f501a9893f02.html",
+   "summary": "Drivers on the George Washington Bridge during a recent rainstorm. The weather outside is going to be actually frightful. But Santa's still cleared for takeoff.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Michael Sol Warren, Mike Hayes",
+   "published": "2026-12-23T18:31:00+00:00"
+  },
+  {
+   "key": "c7d7f8dc16579b6b",
+   "title": "Listening, Learning, And Giving Thanks: Reflections From Harlem At Year\u2019s End",
+   "link": "https://www.harlemworldmagazine.com/listening-learning-and-giving-thanks-reflections-from-harlem-at-years-end/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/c7d7f8dc16579b6b.html",
+   "summary": "By Ian H. Solomon, President & CEO From my RBF office in Harlem, I see the leafless December trees, the diminishing flow of end-of-year commuters, and the glint of morning sun reflecting off the Hudson River.",
+   "category": "harlem",
+   "source": "Harlem World",
+   "author": "Harlem World Magazine",
+   "published": "2026-12-23T18:27:19+00:00"
+  },
+  {
+   "key": "7a4faff907449663",
+   "title": "Man who went missing from Brooklyn club found dead in Newtown Creek, NYPD says",
+   "link": "https://gothamist.com/news/body-found-in-newtown-creek-where-brooklyn-club-goer-went-missing",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/7a4faff907449663.html",
+   "summary": "Keith Nakanishi, 35, was last seen leaving Pacha New York in East Williamsburg between 3:30 and 4 a.m., according to police and the friends who were with him at the time. They said he was walking toward the L train to go back to Manhattan but never made it back to his Upper East Side apartment. A\u2026",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Brittany Kriegstein",
+   "published": "2026-12-23T17:34:00+00:00"
+  },
+  {
+   "key": "71ac727fad9a03f7",
+   "title": "90 Sands St. Residents Confront Supportive Housing CEO in Heated Town Hall Meeting",
+   "link": "https://www.thecityreporter.nyc/2026/12/23/90-sands-brooklyn-town-hall-breaking-ground-cucs-mamdani/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/71ac727fad9a03f7.html",
+   "summary": "During a contentious town hall Tuesday night, city and nonprofit leaders committed to improving conditions at the beleaguered supportive housing building at 90 Sands St. in Dumbo as frustrated tenants pressed for details about when long-sought fixes would materialize. Dozens of residents attended\u2026",
+   "category": "nyc",
+   "source": "The City",
+   "author": "Andrew Giambrone",
+   "published": "2026-12-23T17:29:47+00:00"
+  },
+  {
+   "key": "4667cda2a4ce2707",
+   "title": "Rev. Al Sharpton and National Action Network to host Christmas toy giveaway and community meal",
+   "link": "https://amsterdamnews.com/news/2026/12/23/al-sharpton-hosting-christmas-toy-giveaway-and-community-meal/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/4667cda2a4ce2707.html",
+   "summary": "Rev. Al Sharpton, Mayor Zohran Mamdani and Attorney General Letitia James will join NAN\u2019s annual Christmas meal and toy giveaway in Harlem.",
+   "category": "harlem",
+   "source": "Amsterdam News",
+   "author": "Contributed Press Release",
+   "published": "2026-12-23T17:29:45+00:00"
+  },
+  {
+   "key": "428600feec5073f5",
+   "title": "It was a deadly year for Legionnaires'. Here's how NYC plans to prevent outbreaks in 2027.",
+   "link": "https://gothamist.com/news/it-was-a-deadly-year-for-legionnaires-heres-how-nyc-plans-to-prevent-outbreaks-in-2027",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/428600feec5073f5.html",
+   "summary": "With a new slate of stricter testing, cleaning and monitoring requirements for cooling towers, city leaders hope to break a multiyear streak of outbreaks.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Joe Hong",
+   "published": "2026-12-23T16:00:59+00:00"
+  },
+  {
+   "key": "f37dd15acd01ef5d",
+   "title": "Yankees Birthday of the Day: Fritz Maisel",
+   "link": "https://www.pinstripealley.com/yankees-history-trivia/217231/yankees-history-fritz-maisel-birthday-december-23",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/f37dd15acd01ef5d.html",
+   "summary": "Frederick Charles \u201cFritz\u201d Maisel Born: December 23, 1889 (Catonsville, MD) Died: April 22, 1967 (Baltimore, MD) Yankees Tenure: 1913-17 Young Fritz grew up in Catonsville, Maryland in a German family that was enraptured by baseball (his kid brother, George, beat him to the big leagues by a few\u2026",
+   "category": "yankees",
+   "source": "Pinstripe Alley",
+   "author": "Nick Power",
+   "published": "2026-12-23T16:00:00+00:00"
+  },
+  {
+   "key": "c0acfb3262a37735",
+   "title": "Teen dead after subway surfing on Brooklyn J train, police said",
+   "link": "https://gothamist.com/news/teen-dead-after-subway-surfing-on-brooklyn-j-train-police-said",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/c0acfb3262a37735.html",
+   "summary": "A J train approaches the Marcy Av. station in Williamsburg, Brooklyn. A 15 year old boy was found on the northbound track near Marcy Avenue.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Brittany Kriegstein",
+   "published": "2026-12-23T15:45:00+00:00"
+  },
+  {
+   "key": "98463be78275abdf",
+   "title": "Early Addition: Rep.-elect Constantino is challenging employers to give $1,000 Christmas bonuses",
+   "link": "https://gothamist.com/news/early-addition-rep-elect-constantino-is-challenging-employers-to-give-1000-christmas-bonuses",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/98463be78275abdf.html",
+   "summary": "Because he gave bonuses to employees of his own sticker company, here are your early links: Scaffolding outside Zabar's coming down, Staten Island Democrats hoping for better days ahead, don't all wear the big jorts at the same time and more.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "James Ramsay",
+   "published": "2026-12-23T15:30:57+00:00"
+  },
+  {
+   "key": "f05558d1762c870b",
+   "title": "Inside the Fifth Place, NYC's invitation-only 'absurdist playground for adults'",
+   "link": "https://gothamist.com/arts-entertainment/inside-the-fifth-place-nycs-invitation-only-absurdist-playground-for-adults",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/f05558d1762c870b.html",
+   "summary": "A Fifth Place event The social experiment currently has a 2,000-person wait-list.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Hannah Frishberg",
+   "published": "2026-12-23T14:00:57+00:00"
+  },
+  {
+   "key": "d84765a7e0c78fee",
+   "title": "Airing our Yankees Festivus grievances",
+   "link": "https://www.pinstripealley.com/pinstripe-alley-discussions/217322/yankees-mlb-offseason-festivus-airing-of-grievances-aaron-judge",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/d84765a7e0c78fee.html",
+   "summary": "With the arrival of Festivus, we return to what is becoming a sacred tradition of sorts around these parts: the Airing of Grievances. It\u2019s time to tell us what annoys you the most about the Yankees. Even the most devout fan will have one or two things that irks them about their favorite team, and\u2026",
+   "category": "yankees",
+   "source": "Pinstripe Alley",
+   "author": "Peter Brody",
+   "published": "2026-12-23T14:00:00+00:00"
+  },
+  {
+   "key": "5b43ae4c70259f95",
+   "title": "Tenants: New landlord, same problems a year after Mamdani intervened in bankruptcy sale",
+   "link": "https://gothamist.com/news/tenants-new-landlord-same-problems-a-year-after-mamdani-intervened-in-bankruptcy-sale",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/5b43ae4c70259f95.html",
+   "summary": "Mayor Zohran Mamdani visited a building once owned by Pinnacle Group in Flatbush, Brooklyn the same day he was inaugurated. Mayor Zohran Mamdani rallied with members of the Union of Pinnacle Tenants on his first day in office. A year later, tenants say little has meaningfully changed.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "David Brand",
+   "published": "2026-12-23T13:01:00+00:00"
+  },
+  {
+   "key": "8d44a722eb1fb92a",
+   "title": "Storms threaten holiday travel at New York airports as millions prepare to hit the skies",
+   "link": "http://www.ny1.com/nyc/all-boroughs/news/2026/12/23/storms-threaten-holiday-travel-at-new-york-airports-as-millions-prepare-to-hit-the-skies",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/8d44a722eb1fb92a.html",
+   "summary": "Nationwide storms threaten holiday travel at New York airports as millions of passengers prepare to take to the skies.",
+   "category": "nyc",
+   "source": "NY1",
+   "author": "Carly Haynes",
+   "published": "2026-12-23T12:24:00+00:00"
   },
   {
    "key": "41e532fd2fa2e367",
@@ -24,6 +167,17 @@
    "published": "2026-12-23T11:00:00+00:00"
   },
   {
+   "key": "317a826ec5169b7a",
+   "title": "Clint Eastwood dies at age 96, and senator proposes term limits for Supreme Court justices",
+   "link": "http://www.ny1.com/nyc/all-boroughs/papers/2026/12/23/in-the-papers-122326",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/317a826ec5169b7a.html",
+   "summary": "Rocco Vertuccio takes a look at what's in the papers on this Wednesday, Dec. 23, 2026.",
+   "category": "nyc",
+   "source": "NY1",
+   "author": "Spectrum News Staff",
+   "published": "2026-12-23T10:38:00+00:00"
+  },
+  {
    "key": "b2b955e8f6e746b0",
    "title": "Yankees news: Cole, Stanton\u2019s Hall cases take hit if season lost",
    "link": "https://www.pinstripealley.com/yankees-news/217279/yankees-news-gerrit-cole-giancarlo-stanton-hall-of-fame-lockout-cashman-bednar-blackburn-caballero-offseason-steinbrenner",
@@ -33,6 +187,17 @@
    "source": "Pinstripe Alley",
    "author": "Nick Power",
    "published": "2026-12-23T05:00:00+00:00"
+  },
+  {
+   "key": "9967764b0b624587",
+   "title": "How Darializa Avila Chevalier thinks Congress could \u2018end the genocide in Gaza\u2019",
+   "link": "http://www.ny1.com/nyc/all-boroughs/you-decide-with-errol-louis/2026/12/23/how-darializa-avila-chevalier-thinks-congress-could-end-the-genocide-in-gaza",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/9967764b0b624587.html",
+   "summary": "Newly elected members of Congress are set to be sworn in next month, giving Democrats their largest majority in the House of Representatives in more than 30 years. Rep.-elect Darializa Avila Chevalier was elected last month after defeating incumbent Adriano Espaillat in a contentious primary. The\u2026",
+   "category": "nyc",
+   "source": "NY1",
+   "author": "Spectrum News Staff",
+   "published": "2026-12-23T01:30:00+00:00"
   },
   {
    "key": "ee4b5d72b9a5d2b6",
@@ -46,39 +211,6 @@
    "published": "2026-12-23T00:27:27+00:00"
   },
   {
-   "key": "2f17169fa2d984cd",
-   "title": "Feds charge Bronx man with hate crimes, saying he hurled 'anti-gay slurs' in subway attack",
-   "link": "https://gothamist.com/news/feds-charge-bronx-man-with-hate-crimes-saying-he-hurled-anti-gay-slurs-in-subway-attack",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/2f17169fa2d984cd.html",
-   "summary": "Federal hate crime charges have been filed against a Bronx man accused of yelling homophobic slurs and punching a queer man on the subway, prosecutors in New York said on Tuesday. \u201cThe defendant allegedly attacked the victim because of his sexual orientation, turning an ordinary trip on the subway\u2026",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Giulia Heyward",
-   "published": "2026-12-22T22:39:00+00:00"
-  },
-  {
-   "key": "986c99f3e0a69c04",
-   "title": "NY assemblymember propositioned prison worker, ethics panel says",
-   "link": "https://gothamist.com/news/ny-assemblymember-propositioned-prison-worker-ethics-panel-says",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/986c99f3e0a69c04.html",
-   "summary": "Assemblymember Eddie Gibbs, Democrat representing East Harlem. Democrat Eddie Gibbs, who leaves office Jan. 1, regularly visited jails and prisons while in office.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Samantha Max",
-   "published": "2026-12-22T22:19:00+00:00"
-  },
-  {
-   "key": "c3a985df23ada7c6",
-   "title": "NY attorney general investigating unlicensed taxi app Empower for fraud, lawsuit reveals",
-   "link": "https://gothamist.com/news/ny-attorney-general-investigating-unlicensed-taxi-app-empower-for-fraud-lawsuit-reveals",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/c3a985df23ada7c6.html",
-   "summary": "Traffic crossing the Brooklyn Bridge. City and state regulators allege the company has circumvented fees and surcharges on millions of unlicensed for-hire vehicle trips.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Clayton Guse",
-   "published": "2026-12-22T21:44:00+00:00"
-  },
-  {
    "key": "862946864453fa16",
    "title": "Yankees Birthday of the Day: Zack Britton",
    "link": "https://www.pinstripealley.com/yankees-history-trivia/217283/yankees-history-zack-britton-birthday-december-22-closer-orioles-trade-bullpen-chapman-ottavino",
@@ -88,17 +220,6 @@
    "source": "Pinstripe Alley",
    "author": "Jeremy Nielsen",
    "published": "2026-12-22T21:21:21+00:00"
-  },
-  {
-   "key": "5f6cb91e3c0d21e8",
-   "title": "Deteriorating bridges in NJ may keep $2 billion Amtrak trains from debuting on time",
-   "link": "https://gothamist.com/news/deteriorating-bridges-in-nj-may-keep-2-billion-amtrak-trains-from-debuting-on-time",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/5f6cb91e3c0d21e8.html",
-   "summary": "Am Amtrak Airo train The Airos have already entered service in other parts of the country.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Michael Sol Warren",
-   "published": "2026-12-22T21:21:00+00:00"
   },
   {
    "key": "edff22d869c0aa17",
@@ -123,17 +244,6 @@
    "published": "2026-12-22T20:36:54+00:00"
   },
   {
-   "key": "223ba22213f2dbcb",
-   "title": "NY Gov. Hochul pardons 50 Cent for old drug conviction",
-   "link": "https://gothamist.com/news/ny-gov-hochul-pardons-50-cent-for-old-drug-conviction",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/223ba22213f2dbcb.html",
-   "summary": "50 Cent\u2019s decades-old criminal convictions are officially no more. New York Gov. Kathy Hochul on Tuesday pardoned the chart-topping rapper, whose legal name is Curtis Jackson, erasing a pair of drug-related felonies from his record as part of an end-of-year batch of pardons and commutations.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Jon Campbell",
-   "published": "2026-12-22T20:33:17+00:00"
-  },
-  {
    "key": "5078b8e680767cbe",
    "title": "Harlem To Hollis Holiday Rain Preparedness & Travel Advisory",
    "link": "https://www.harlemworldmagazine.com/harlem-to-hollis-holiday-rain-preparedness-travel-advisory/",
@@ -143,28 +253,6 @@
    "source": "Harlem World",
    "author": "Harlem World Magazine",
    "published": "2026-12-22T19:56:46+00:00"
-  },
-  {
-   "key": "867e3c2d008eb57a",
-   "title": "Another clubgoer is missing near Brooklyn venue with a history of safety issues, NYPD says",
-   "link": "https://gothamist.com/news/another-club-goer-goes-missing-at-brooklyn-venue-with-history-of-safety-issues",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/867e3c2d008eb57a.html",
-   "summary": "A 35-year-old man went missing early Saturday morning after leaving one of Brooklyn\u2019s biggest nightclubs \u2014 the latest in a string of similar disappearances that have plagued the area for years. Keith Nakanishi was last seen leaving Pacha New York on Stewart Avenue in East Williamsburg between 3:30\u2026",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Brittany Kriegstein",
-   "published": "2026-12-22T18:49:00+00:00"
-  },
-  {
-   "key": "67146ddd5969be44",
-   "title": "NYC boat operator pleads guilty in capsizing that killed mom and baby",
-   "link": "https://gothamist.com/news/nyc-boat-operator-pleads-guilty-in-capsizing-that-killed-mom-and-baby",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/67146ddd5969be44.html",
-   "summary": "A New Jersey boat operator whose vessel capsized in New York Harbor in August, killing a mother and her infant daughter, pleaded guilty to misconduct and neglect charges in Manhattan federal court Tuesday. Federal prosecutors said Manuel Hernandez was operating the Yamaha AR210 near Liberty Island\u2026",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "David Brand",
-   "published": "2026-12-22T18:29:00+00:00"
   },
   {
    "key": "d796157270704308",
@@ -321,28 +409,6 @@
    "published": "2026-12-22T12:35:00+00:00"
   },
   {
-   "key": "6d6c5efe6e8a84c5",
-   "title": "Yankees Potential Free Agent Target: Eugenio Su\u00e1rez",
-   "link": "https://www.pinstripealley.com/yankees-roster/217260/ankees-free-agent-rumors-eugenio-suarez-third-base-reds",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/6d6c5efe6e8a84c5.html",
-   "summary": "For the better part of a decade now, the Yankees have been in a perpetual search for a third baseman. After two strong seasons, admittedly in a juiced ball year (2019) and a COVID-shortened season (2020), Gio Urshela struggled in 2021, prompting the Yankees to trade for Josh Donaldson after the\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "John Griffin",
-   "published": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "key": "6cccdbc6fa1ca693",
-   "title": "Today on Pinstripe Alley \u2013 12/22/26",
-   "link": "https://www.pinstripealley.com/pinstripe-alley-discussions/217238/yankees-mlb-pinstripe-alley-12-22-26",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/6cccdbc6fa1ca693.html",
-   "summary": "Without any MLB hot stove transactions to analyze, any minor league deals or moves made by foreign teams stand out right now. To wit, yesterday the NC Dinos of KBO announced they\u2019d signed outfielder Edouard Julien and pitcher Jason Alexander. Julien\u2019s name jumped out, as he\u2019s just 27 and earned\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Jake Devin",
-   "published": "2026-12-22T11:00:00+00:00"
-  },
-  {
    "key": "dc4eafb291590e2c",
    "title": "Higher Security Benefit Cards for SNAP Will Arrive in New York in Early 2027",
    "link": "https://www.thecityreporter.nyc/2026/12/22/snap-ebt-stolen-money-fraud-chip-card/",
@@ -374,72 +440,6 @@
    "source": "The City",
    "author": "Gwynne Hogan",
    "published": "2026-12-22T10:00:00+00:00"
-  },
-  {
-   "key": "72d8c79b94e99977",
-   "title": "New York-area airports brace for 5 million holiday travelers",
-   "link": "http://www.ny1.com/nyc/all-boroughs/news/2026/12/22/--new-york-area-airports-brace-for-5-million-holiday-travelers",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/72d8c79b94e99977.html",
-   "summary": "Federal transportation officials are projecting the busiest Christmas travel period in 20 years.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Olivia Leach",
-   "published": "2026-12-22T09:00:00+00:00"
-  },
-  {
-   "key": "651c4cd0769b7ed6",
-   "title": "Buffalo mass shooter convicted, and Congress moves to ban 'death bets'",
-   "link": "http://www.ny1.com/nyc/all-boroughs/papers/2026/12/22/in-the-papers-122226",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/651c4cd0769b7ed6.html",
-   "summary": "Jamie Stelter takes a look at what's in the papers on this Tuesday, Dec. 22, 2026.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Spectrum News Staff",
-   "published": "2026-12-22T08:55:00+00:00"
-  },
-  {
-   "key": "deeb766b08759d5a",
-   "title": "50 Cent is pardoned by New York Gov. Hochul for old drug convictions",
-   "link": "http://www.ny1.com/nyc/all-boroughs/entertainment/2026/12/23/50-cent-is-pardoned-by-new-york-gov-hochul-for-old-drug-convictions",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/deeb766b08759d5a.html",
-   "summary": "Gov. Kathy Hochul pardoned rapper and actor Curtis \u201c50 Cent\u201d Jackson on Tuesday for drug convictions from more than three decades ago.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Associated Press",
-   "published": "2026-12-22T07:03:00+00:00"
-  },
-  {
-   "key": "d8c9efe0a923f396",
-   "title": "Mainly dry through Wednesday, flood risk Christmas Eve",
-   "link": "http://www.ny1.com/nyc/all-boroughs/weather/2020/07/04/new-york-city-all-boroughs-daily-forecast",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/d8c9efe0a923f396.html",
-   "summary": "Travel impacts are likely on Thursday as a significant storm system arrives.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Spectrum News Weather Staff",
-   "published": "2026-12-22T06:30:00+00:00"
-  },
-  {
-   "key": "c28a723959c10b7f",
-   "title": "Boat operator pleads guilty to capsizing that killed mother and baby",
-   "link": "http://www.ny1.com/nyc/all-boroughs/news/2026/12/22/boat-operator-pleads-guilty-to-august-capsizing-that-killed-mother-and-baby",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/c28a723959c10b7f.html",
-   "summary": "Manuel Hernandez apologized in federal court for the August boat capsizing in New York Harbor.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Carly Haynes",
-   "published": "2026-12-22T03:20:00+00:00"
-  },
-  {
-   "key": "85998b7a60d36ee6",
-   "title": "Storm could complicate one of the busiest holiday travel days",
-   "link": "http://www.ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/22/storm-could-complicate-one-of-the-busiest-holiday-travel-days",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/85998b7a60d36ee6.html",
-   "summary": "At Penn Station on Tuesday, some travelers said they were relieved to be leaving New York before the worst of the weather arrives.",
-   "category": "nyc",
-   "source": "NY1",
-   "author": "Emma Barnett",
-   "published": "2026-12-22T03:05:00+00:00"
   }
  ]
 }
