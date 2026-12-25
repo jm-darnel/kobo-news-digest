@@ -2,6 +2,72 @@
  "version": 1,
  "items": [
   {
+   "key": "ed0232d578085820",
+   "title": "Early Christmas fire at Queens Con Edison substation sends smoke into night sky",
+   "link": "https://gothamist.com/news/early-christmas-fire-at-con-edison-substation-sends-plumes-of-smoke-into-queens-sky",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/ed0232d578085820.html",
+   "summary": "No one was hurt, and there were no major power outages connected to the fire.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Louis C. Hochman",
+   "published": "2026-12-25T14:22:00+00:00"
+  },
+  {
+   "key": "87f9dec9e6cc9666",
+   "title": "Massive, crumbling Jersey City train shed could become jewel of Liberty State Park",
+   "link": "https://gothamist.com/news/massive-crumbling-jersey-city-train-shed-could-become-jewel-of-liberty-state-park",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/87f9dec9e6cc9666.html",
+   "summary": "For decades, the outdoor train shed of the historic Central Railroad of New Jersey Terminal in Liberty State Park sheltered people on 12 platforms as they boarded and departed trains running on 20 tracks. Some were immigrants boarding trains to their final destinations after sailing into New York\u2026",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Michael Sol Warren",
+   "published": "2026-12-25T14:00:59+00:00"
+  },
+  {
+   "key": "3229ceddc902e169",
+   "title": "Imagining Christmas songs as walk-up music",
+   "link": "https://www.pinstripealley.com/pinstripe-alley-discussions/217361/yankees-christmas-songs-walkup-music-aaron-judge-ben-rice-cam-schlittler",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/3229ceddc902e169.html",
+   "summary": "For as long as I\u2019ve been alive, walk-up music has been a key part of the modern baseball experience. While many players change up their music rather frequently, for others, their song choice (or rather, often the song chosen for them) becomes synonymous with them. To this day, I cannot hear \u201cEnter\u2026",
+   "category": "yankees",
+   "source": "Pinstripe Alley",
+   "author": "John Griffin",
+   "published": "2026-12-25T14:00:00+00:00"
+  },
+  {
+   "key": "f7aa2d9d6cbb3303",
+   "title": "Where to go in 2027: Gothamist's map of NYC\u2019s public restrooms",
+   "link": "https://gothamist.com/news/where-to-go-in-2027-gothamists-map-of-nycs-public-restrooms",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/f7aa2d9d6cbb3303.html",
+   "summary": "A men's room stall in Brooklyn. The Mamdani administration has made potties a priority in its quest to make the city more liveable. Here\u2019s what's changing.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Joe Hong",
+   "published": "2026-12-25T11:30:57+00:00"
+  },
+  {
+   "key": "856d5d8fb1dae7cc",
+   "title": "What NYC neighborhoods pay more for groceries? This dashboard has the answer.",
+   "link": "https://gothamist.com/news/what-nyc-neighborhoods-pay-more-for-groceries-this-dashboard-has-the-answer",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/856d5d8fb1dae7cc.html",
+   "summary": "A volunteer seen packing groceries to be distributed at the Holy Apostles Soup Kitchen And Pantry The city released more than 30 datasets mapping the city\u2019s food insecurity.",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Karen Yi",
+   "published": "2026-12-25T11:00:57+00:00"
+  },
+  {
+   "key": "77c824525b1d0508",
+   "title": "Today on Pinstripe Alley \u2013 12/25/26",
+   "link": "https://www.pinstripealley.com/pinstripe-alley-discussions/217431/today-on-pinstripe-alley-12-25-26",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/77c824525b1d0508.html",
+   "summary": "Good morning everyone, and Merry Christmas to those who celebrate! The weather\u2019s been a mess around where I\u2019m visiting extended family, but spirits remain high. I hope it\u2019s similarly good for you all, wherever you are.\u2026",
+   "category": "yankees",
+   "source": "Pinstripe Alley",
+   "author": "Andrew Mearns",
+   "published": "2026-12-25T11:00:00+00:00"
+  },
+  {
    "key": "91fa263158a56f33",
    "title": "Yankees news: The hidden versatility Arraez brings",
    "link": "https://www.pinstripealley.com/yankees-news/217411/yankees-news-mlb-lockout-arraez-signing-versatility-npb-christmas-signings",
@@ -112,17 +178,6 @@
    "published": "2026-12-24T16:30:58+00:00"
   },
   {
-   "key": "ab458b75f2fa4874",
-   "title": "The 8 big moments that defined Mamdani\u2019s first year in office",
-   "link": "https://gothamist.com/news/the-8-big-moments-that-defined-mamdanis-first-year-in-office",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/ab458b75f2fa4874.html",
-   "summary": "Mamdani expanded free childcare, cheered on the Knicks and grappled with the realities of governing.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Elizabeth Kim",
-   "published": "2026-12-24T16:00:58+00:00"
-  },
-  {
    "key": "f02e0d3348448366",
    "title": "Yankees Birthday of the Day: Miguel Castro",
    "link": "https://www.pinstripealley.com/yankees-history-trivia/217350/yankees-history-miguel-castro-birthday-december-24",
@@ -132,39 +187,6 @@
    "source": "Pinstripe Alley",
    "author": "Jonathan Farrar",
    "published": "2026-12-24T16:00:00+00:00"
-  },
-  {
-   "key": "feb893bec748fc6a",
-   "title": "Ecologists seek emergency protections for NYC\u2019s night herons",
-   "link": "https://gothamist.com/news/ecologists-seek-emergency-protections-for-nycs-night-herons",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/feb893bec748fc6a.html",
-   "summary": "A black-crowned night heron in Lido Beach, New York. The nocturnal creature is the Big Apple\u2019s most common wading bird. Its population in the city\u2019s harbor has declined by more than half over the past two decades.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Rosemary Misdary",
-   "published": "2026-12-24T15:00:57+00:00"
-  },
-  {
-   "key": "3808e39c61f327ab",
-   "title": "Early Addition: The NYPL's white whale? Getting back its 1st edition of 'Moby-Dick'",
-   "link": "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/3808e39c61f327ab.html",
-   "summary": "People walk past the New York Public Library - Stephen A. Schwarzman Building on 5th Avenue on October 24, 2026, in New York City. Because it was stolen in a 1931 heist, here are your early links: Mace and pepper spray can now be sold in New York City, six partridges were found in parts of Brooklyn\u2026",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Maddie Bristowe",
-   "published": "2026-12-24T14:55:41+00:00"
-  },
-  {
-   "key": "2b2b53afa7f21cf3",
-   "title": "How a major flood could wreak havoc on North Jersey's hospitals",
-   "link": "https://gothamist.com/news/how-a-major-flood-could-wreak-havoc-on-north-jerseys-hospitals",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/2b2b53afa7f21cf3.html",
-   "summary": "Hospital beds are lined up outside Hoboken University Medical Center as clean-up operations take place on in 2012 following Hurricane Dandy Hudson County now has just one hospital outside of a flood zone.",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Michael Sol Warren",
-   "published": "2026-12-24T14:00:56+00:00"
   },
   {
    "key": "ae311cc311c7cf04",
@@ -178,17 +200,6 @@
    "published": "2026-12-24T12:00:00+00:00"
   },
   {
-   "key": "f01dc2bd1d0b9d1f",
-   "title": "Today on Pinstripe Alley \u2013 12/24/26",
-   "link": "https://www.pinstripealley.com/pinstripe-alley-discussions/217364/yankees-mlb-pinstripe-alley-12-24-26",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/f01dc2bd1d0b9d1f.html",
-   "summary": "Among the moves MLB teams can still make during this period of darkness are signings of coaches and front office personnel. The Orioles made a couple of such moves just yesterday that I thought were interesting: Baltimore poached Devin Rose away from the Red Sox, where he\u2019d been Boston\u2019s pitching\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Jake Devin",
-   "published": "2026-12-24T11:00:00+00:00"
-  },
-  {
    "key": "16b6ae4fb6d6fb5f",
    "title": "Hochul signs new data center protections into law in New York",
    "link": "http://www.ny1.com/nyc/all-boroughs/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
@@ -198,17 +209,6 @@
    "source": "NY1",
    "author": "Brian Campbell",
    "published": "2026-12-24T09:24:00+00:00"
-  },
-  {
-   "key": "c114afb460f88409",
-   "title": "Yankees news: 1958 World Series champ Bobby Shantz dies",
-   "link": "https://www.pinstripealley.com/yankees-news/217376/yankees-mlb-news-1958-world-series-champ-dies-bobby-shantz-brent-suter-mlbpa-lockout-salary-cap-worst-contracts-jacoby-ellsbury",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/c114afb460f88409.html",
-   "summary": "CBS Sports | Mike Axisa: Bobby Shantz, the last living member of the Philadelphia Athletics and a Yankee from 1957 to 1960, passed away at 101 years old on Wednesday, according to an MLB announcement. The left-hander was the 1952 AL MVP with the A\u2019s after posting a 2.48 ERA with a 24-7 record, and\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Andr\u00e9s Ch\u00e1vez",
-   "published": "2026-12-24T05:00:00+00:00"
   },
   {
    "key": "e07af9ccec62e4f7",
