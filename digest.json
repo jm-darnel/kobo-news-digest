@@ -2,6 +2,28 @@
  "version": 1,
  "items": [
   {
+   "key": "b53dad3d99ecee3c",
+   "title": "NYC stargazers can catch celestial fireworks and another supermoon in January",
+   "link": "https://gothamist.com/news/nyc-stargazers-can-catch-celestial-fireworks-and-another-supermoon-in-january",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/b53dad3d99ecee3c.html",
+   "summary": "We're also in the midst of supermoon season with the third consecutive supermoon of four. Despite the cooling weather, long midwinter nights coupled with cold air that clears out haze and clouds will make stars and planets easier to spot at night, including the constellation Auriga, the charioteer\u2026",
+   "category": "nyc",
+   "source": "Gothamist",
+   "author": "Rosemary Misdary",
+   "published": "2027-01-02T13:00:59+00:00"
+  },
+  {
+   "key": "5c58fe6dee14211b",
+   "title": "Today on Pinstripe Alley \u2013 1/2/27",
+   "link": "https://www.pinstripealley.com/pinstripe-alley-discussions/217900/today-on-pinstripe-alley-yankees-1-2-27",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/5c58fe6dee14211b.html",
+   "summary": "Today on Pinstripe Alley - 1/2/27 Rocking into the first weekend of the new year.",
+   "category": "yankees",
+   "source": "Pinstripe Alley",
+   "author": "Madison Pavich",
+   "published": "2027-01-02T11:00:00+00:00"
+  },
+  {
    "key": "218b01db6a849a59",
    "title": "Yankees news: Boone\u2019s son hired as UTEP GM",
    "link": "https://www.pinstripealley.com/yankees-news/217889/yankees-news-aaron-boone-utep-steinbrenner-trade-offseason-lockout",
@@ -145,17 +167,6 @@
    "published": "2026-12-31T22:42:00+00:00"
   },
   {
-   "key": "5d804d1c1c0fdaa9",
-   "title": "NYC installed 800 low-speed zones around schools in 2026, Mamdani says",
-   "link": "https://gothamist.com/news/nyc-installed-800-low-speed-zones-around-schools-in-2026-mamdani-says",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/5d804d1c1c0fdaa9.html",
-   "summary": "New York City\u2019s Department of Transportation installed two new low-speed school zones on Thursday, bringing the total number of zones added this year to 800. Mayor Zohran Mamdani first announced the initiative to massively expand the number of slow school zones in March. There are now 1,300\u2026",
-   "category": "nyc",
-   "source": "Gothamist",
-   "author": "Catalina Gonella",
-   "published": "2026-12-31T20:52:00+00:00"
-  },
-  {
    "key": "8c2fdc82e6235191",
    "title": "From Harlem To The Hudson, PowerSchool Pays $1.2M Over Data Breach",
    "link": "https://www.harlemworldmagazine.com/from-harlem-to-the-hudson-powerschool-pays-1-2m-over-data-breach/",
@@ -165,17 +176,6 @@
    "source": "Harlem World",
    "author": "Harlem World Magazine",
    "published": "2026-12-31T19:16:50+00:00"
-  },
-  {
-   "key": "472b887acf41d742",
-   "title": "A farewell to the Yankees we lost in 2026",
-   "link": "https://www.pinstripealley.com/yankees-history-trivia/217624/yankees-2026-obituaries-former-players-memoriam-tribute-rip",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/472b887acf41d742.html",
-   "summary": "Barring any shocking developments in the dormant MLB lockout, we have reached Pinstripe Alley\u2019s last article of 2026. In addition to sincerely thanking you all for following us this year\u2014whether this is your first post or your 10,000th\u2014I am continuing my still-relatively-recent tradition of\u2026",
-   "category": "yankees",
-   "source": "Pinstripe Alley",
-   "author": "Andrew Mearns",
-   "published": "2026-12-31T19:00:00+00:00"
   },
   {
    "key": "343dd29c4a6cf777",
@@ -431,15 +431,15 @@
    "published": "2026-12-30T10:01:00+00:00"
   },
   {
-   "key": "8fad784c2ecabda0",
-   "title": "Props: Insulated Hoodie Jacket Keeps Harlemites Warm And Moving In This Cold, As-pirational Weather",
-   "link": "https://www.harlemworldmagazine.com/insulated-hoodie-jacket-keeps-harlemites-warm-and-moving-in-this-cold-as-pirational-weather/",
-   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/8fad784c2ecabda0.html",
-   "summary": "By HWM This men\u2019s insulated hoodie jacket uses Coreloft synthetic insulation to trap heat without bulk and keep you warm in this Harlem weather even when wet.",
+   "key": "63413c046edac713",
+   "title": "New Year\u2019s Eve Concert For Peace",
+   "link": "https://www.harlemworldmagazine.com/new-years-eve-concert-for-peace/",
+   "page_url": "https://jm-darnel.github.io/kobo-news-digest/articles/63413c046edac713.html",
+   "summary": "A Cathedral tradition since 1984, with Leonard Bernstein among its early champions, the Concert for Peace has brought generations of New Yorkers together for an evening of extraordinary music, reflection, and community. This year\u2019s program celebrates the remarkable talents of several of the\u2026",
    "category": "harlem",
    "source": "Harlem World",
    "author": "Harlem World Magazine",
-   "published": "2026-12-30T00:11:05+00:00"
+   "published": "2026-12-30T01:27:40+00:00"
   }
  ]
 }
